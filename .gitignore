@@ -1,0 +1,4 @@
+.envrc
+mem/qdrant_storage
+*__pycache__*
+.env
